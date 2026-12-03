@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khoj Ghar - List Your Property</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body class="req-all">
+  <header>
+    <a class="back-link" href="index.html">← Back to Home</a>
+    <h1 id="page-heading">List Your Property</h1>
+  </header>
+
+  <section class="form-box">
+    <label>Property Title</label>
+    <input type="text" id="title" placeholder="e.g. 2BHK Apartment">
+
+    <label>Type</label>
+    <select id="type">
+      <option value="Rent">Rent</option>
+      <option value="Lease">Lease</option>
+      <option value="Buy">Buy</option>
+      <option value="PG">PG & Hostels</option>
+      <option value="Commercial">Commercial</option>
+      <option value="Plot">Plots & Land</option>
+      <option value="New Project">New Project</option>
+    </select>
+
+    <label>City</label>
+    <input type="text" id="city" placeholder="e.g. Bangalore">
+
+    <label>Area</label>
+    <input type="text" id="area" placeholder="e.g. Jayanagar">
+
+    <label>Price</label>
+    <input type="text" id="price" placeholder="e.g. ₹15,000/month or ₹50 Lakh">
+
+    <label id="deposit-label">Advance / Deposit</label>
+    <input type="text" id="deposit" placeholder="e.g. ₹1 Lakh (not needed for Buy, Plot, New Project)">
+
+    <label>Size</label>
+    <input type="text" id="size" placeholder="e.g. 1000 sq ft">
+
+    <label class="optional">Description (optional)</label>
+    <textarea id="description" rows="4" placeholder="Tell people about your property"></textarea>
+
+    <label class="optional">Amenities (optional, separate with commas)</label>
+    <input type="text" id="amenities" placeholder="e.g. Parking, Lift, WiFi">
+
+    <label>Your Name</label>
+    <input type="text" id="owner" placeholder="Owner name">
+
+    <label>Phone Number</label>
+    <input type="tel" id="phone" placeholder="10-digit mobile number">
+
+    <label>Property location on the map</label>
+    <div class="map-tools">
+      <input type="text" id="map-search" placeholder="Search area or landmark">
+      <button type="button" id="map-search-btn">Search</button>
+      <button type="button" id="my-loc-btn">📍 Use my location</button>
+    </div>
+    <div id="pick-map" class="pick-map"></div>
+    <p class="muted" id="pin-status">Click the map to drop a pin. You can drag the pin to adjust it.</p>
+
+    <button id="submit-btn">Submit Property</button>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="nav.js"></script>
+  <script type="module" src="list.js"></script>
+</body>
+</html>

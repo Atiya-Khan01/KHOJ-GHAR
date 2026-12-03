@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khoj Ghar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Khoj-Ghar</h1>
+    <h4>Find it. Love it. Live it</h4>
+    <p>Find homes, PGs, Hostels, Plots & More - all in one place.</p>
+    <h4>Your next Chapter starts here.</h4>
+  </header>
+
+  <section class="search-box">
+    <input type="text" id="search-input" placeholder="Search by city or area">
+    <button id="search-btn">Search</button>
+  </section>
+
+  <section class="categories">
+    <a class="card" href="listings.html?type=Rent">🏠 Rent</a>
+    <a class="card" href="listings.html?type=Lease">🔑 Lease</a>
+    <a class="card" href="listings.html?type=Buy">🏢 Buy</a>
+    <a class="card" href="listings.html?type=PG">🛏️ PG & Hostels</a>
+    <a class="card" href="listings.html?type=Commercial">🏪 Commercial</a>
+    <a class="card" href="listings.html?type=Plot">🌱 Plots & Land</a>
+    <a class="card" href="listings.html?type=New Project">🏗️ New Projects</a>
+    <a class="list-card" href="list.html">📝 List Your Property</a>
+  </section>
+
+  <script>
+    const input = document.getElementById("search-input");
+    const btn = document.getElementById("search-btn");
+
+    function doSearch() {
+      const text = input.value.trim();
+      if (text === "") return;
+      window.location.href = "listings.html?search=" + encodeURIComponent(text);
+    }
+
+    btn.addEventListener("click", doSearch);
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") doSearch();
+    });
+  </script>
+  
+  <script type="module" src="nav.js"></script>
+</body>
+</html>

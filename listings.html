@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khoj Ghar - Listings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="back-link" href="index.html">← Back to Home</a>
+    <h1 id="page-title">Properties</h1>
+  </header>
+  
+<section class="filter-bar">
+    <input type="text" id="filter-text" placeholder="Area, city or name">
+    <input type="number" id="filter-price" placeholder="Max price in ₹ (e.g. 20000)">
+    <button id="reset-btn">Reset</button>
+  </section>
+
+  <section class="listings" id="listings"></section>
+
+  <script src="data.js"></script>
+  <script type="module" src="listings.js"></script>
+
+  <script type="module" src="nav.js"></script>
+</body>
+</html>
